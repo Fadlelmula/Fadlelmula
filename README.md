@@ -1,189 +1,311 @@
-
 <div align="center">
 
-<img src="./assets/BannerNew.png" alt="Fadlelmula Ali" width="100%" />
+<img src="./assets/BannerNew.png" width="100%" alt="Fadlelmula — Personal banner">
 
-<br/>
-
-<a href="https://github.com/fadlelmula">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=E10B2C&center=true&vCenter=true&width=720&lines=Observe.+Analyze.+Build.+Refine.;Systems+are+technical.+So+are+people.;Discipline+turns+dreams+into+freedom." alt="Observe. Analyze. Build. Refine." />
-</a>
-
-<br/><br/>
+<br>
 
 <a href="https://fadlelmula.com">
-  <img src="https://img.shields.io/badge/Explore%20my%20website-fadlelmula.com-E10B2C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website" />
+<img src="https://img.shields.io/badge/WEBSITE-fadlelmula.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 <a href="https://www.linkedin.com/in/fadlelmulaali">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-b3122b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-</div>
-
----
-
-<a id="top"></a>
-
-<div align="center">
-
-# Fadlelmula Ali
-
-### Computer Science × AI × Psychology
-
-*Somewhere between what is known and what remains to be understood.*
-
-**Builder · Curious mind · Systems thinker**
-
-[🧠 About](#-about) · [⚡ Focus](#-what-im-exploring) · [🚀 Projects](#-selected-work) · [🔭 Now](#-currently) · [📚 Learning](#-learning) · [🌍 Languages](#-languages) · [📡 Connect](#-connect)
-
-</div>
-
----
-
-```text
-$ whoami
-
-Fadlelmula Ali
-Computer Science Graduate
-
-interests: AI / psychology / human behavior
-approach:  observe → analyze → build → refine
-status:    always learning
-```
-
-## 🧠 About
-
-I'm interested in the space where **technology meets human behavior**.
-
-My background is in computer science, and I'm drawn to AI, psychology, and the systems people interact with every day. I like understanding how things work, questioning why they work that way, and building better alternatives when I can.
-
-Beyond code, I spend time exploring decision-making, game theory, business strategy, product thinking, and the small details that shape how people experience technology.
-
-I document my work, experiments, recommendations, and ideas on my personal website:
-
-<div align="center">
-
-### [fadlelmula.com](https://fadlelmula.com)
-
-*Somewhere between what is known and what remains to be understood.*
-
-</div>
-
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
-
-## ⚡ What I'm exploring
-
-| Area | Current focus |
-|---|---|
-| 🤖 **Artificial Intelligence** | Generative AI, prompt engineering, responsible AI, ethics and bias |
-| 💻 **Computer Science** | Programming fundamentals, Python, databases and software development |
-| 🧠 **Psychology & people** | Human behavior, decision-making, mental models and human-centered technology |
-| 🎨 **Product & experience** | UX/UI, information design, product thinking and gamification |
-| 📈 **Strategy** | Game theory, business strategy, Agile and strategic planning |
-
-These are areas I'm actively exploring and developing—not a claim of mastery.
-
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
-
-## 🚀 Selected work
-
-### [fadlelmula.com](https://fadlelmula.com)
-
-**My personal corner of the internet.**
-
-A place for my projects, interests, recommendations, writing, and ideas. It brings together the things I'm building and the things I'm curious about.
-
-[Visit the website →](https://fadlelmula.com)
-
-### [Learning-Archive](https://github.com/Fadlelmula/Learning-Archive)
-
-**A sandbox for learning by doing.**
-
-Small code experiments, system tests, and practical explorations—because I learn more by building, breaking, and refining than by collecting tutorials.
-
-[Explore the repository →](https://github.com/Fadlelmula/Learning-Archive)
-
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
-
-## 🔬 Latest from the lab
-
-<!-- LATEST-REPOS:START -->
-- [`DRACY-NOCTURNE`](https://github.com/Fadlelmula/DRACY-NOCTURNE) · DRACY: NOCTURNE - an offline-first gothic visual novel prologue · updated 2026-11-27
-- [`bergag`](https://github.com/Fadlelmula/bergag) · Local-first desktop information and reading platform for Windows (Bergag M1-M9, MIT licensed) · updated 2026-11-22
-- [`rawjan`](https://github.com/Fadlelmula/rawjan) · Private, local-first personal finance desktop app for Windows: double-entry ledger, budgets, savings, investments, liabilities and net worth. · updated 2026-11-18
-- [`Learning-Archive`](https://github.com/Fadlelmula/Learning-Archive) · A high entropy sandbox for small code experiments, system tests, and the occasional human-shaped edge case. · updated 2026-11-14
-<!-- LATEST-REPOS:END -->
-
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
-
-## 🔭 Currently
-
-- Exploring AI and its practical, human-centered applications.
-- Learning more about psychology, decision-making, and human behavior.
-- Strengthening my software development foundations through projects.
-- Turning ideas into working experiments instead of leaving them in a notes app.
-
-> **A principle I'm testing:** build to understand; refine to improve.
-
-## 📚 Learning
-
-**90+ MOOCs and online courses** across a range of subjects, including:
-
-- **AI:** Generative AI, prompt engineering, AI ethics, bias, and AI in the workplace.
-- **Computer Science & data:** Python, SQL, Microsoft SQL Server, databases, and data analysis.
-- **Design & experience:** UX/UI, UX research, information design, and digital storytelling.
-- **Business & strategy:** Product management, Agile, strategic planning, SEO, and digital marketing.
-- **Other interests:** IoT, nanotechnology, WordPress, gamification, and languages.
-
-I see courses as starting points. The real test is what I can understand, apply, and build afterwards.
-
-<div align="right"><sub><a href="#top">↑ back to top</a></sub></div>
-
-
-## 🧪 A little personality
-
-```text
-$ sudo apt install personality
-
-✓ Curiosity
-✓ Programming
-✓ Psychology
-✓ Strategy
-✓ Asking one more question
-
-WARNING: another idea has entered the backlog.
-STATUS: works on my machine™
-```
-
-🌺 **The red spider lily** — a small symbol I keep coming back to. Distinctive, understated, and hard to mistake.
-
-## 📡 Connect
-
-If something here interests you, feel free to reach out.
-
-<div align="center">
-
-<a href="https://fadlelmula.com">
-  <img src="https://img.shields.io/badge/Website-fadlelmula.com-E10B2C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-</a>
-<a href="https://www.linkedin.com/in/fadlelmulaali">
-  <img src="https://img.shields.io/badge/LinkedIn-fadlelmulaali-b3122b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 <a href="https://github.com/Fadlelmula">
-  <img src="https://img.shields.io/badge/GitHub-Fadlelmula-b3122b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GITHUB-Fadlelmula-111111?style=for-the-badge&logo=github&logoColor=white">
 </a>
-<a href="mailto:work@fadlelmula.com">
-  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-b3122b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+
+<br><br>
+
+# FADLELMULA ALI
+
+### Computer Science Graduate · AI · Software Engineering · Psychology
+
+*Somewhere between what is known and what remains to be understood.*
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=DC3545&center=true&vCenter=true&width=650&lines=Observe.+Analyze.+Build.+Refine.;Technology+meets+human+behavior.;Ideas+are+worth+building.;Currently+debugging+reality." alt="Typing introduction">
+
+<br>
+
+*I turn curiosity, questionable ideas, and an unreasonable number of browser tabs into projects.*
 
 </div>
 
 ---
 
+## 01 — Beyond the Code
+
+I'm a Computer Science graduate interested in the intersection of technology, artificial intelligence, data, and human psychology.
+
+I enjoy understanding how things work, questioning how they could work better, and turning ideas into practical projects.
+
+My interests extend beyond software development. I'm particularly interested in human behavior, decision-making, intelligent systems, privacy, and the relationship between people and technology.
+
+I believe understanding is the beginning of innovation.
+
+### My operating principles
+
+- **Curiosity:** Never stop questioning.
+- **Understanding:** Learn the system before changing it.
+- **Creation:** Turn interesting ideas into working products.
+- **Iteration:** Build, test, break, improve, repeat.
+- **Privacy:** Respect the people behind the data.
+- **Independence:** Think critically rather than follow blindly.
+
+---
+
+## 02 — Selected Creations
+
+Different ideas. Different challenges. One common theme: building things that should exist.
+
 <div align="center">
 
-<sub>🔴 Observe. Analyze. Build. Refine. · <a href="#top">Back to top ↑</a></sub>
+### RAWJAN
+**Personal Finance · Privacy · Desktop Software**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E10B2C,45:3a0a12,100:050505&height=110&section=footer" width="100%" />
+<a href="https://github.com/Fadlelmula/rawjan">
+<img src="https://img.shields.io/badge/EXPLORE_RAWJAN-181818?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+A privacy-focused, local-first personal finance application designed around financial clarity and control.
+
+- Double-entry accounting ledger.
+- Encrypted local database.
+- Transactions, budgets, savings and liabilities.
+- Net worth and financial analytics.
+- Financial statement imports and encrypted backups.
+- Windows desktop application.
+
+**Built with:** Rust · Tauri · SQLite · SQLCipher
+
+---
+
+<div align="center">
+
+### BERGAG
+**RSS · Information Management · Desktop Software**
+
+<a href="https://github.com/Fadlelmula/bergag">
+<img src="https://img.shields.io/badge/EXPLORE_BERGAG-181818?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+An RSS reading and information-management project focused on personal control, local profiles, and a flexible reading experience.
+
+- Local profiles.
+- OPML feed management.
+- Optional local AI integration.
+- Privacy-conscious approach.
+
+**Built with:** React · TypeScript · Ollama integration
+
+---
+
+<div align="center">
+
+### DRACY: NOCTURNE
+**Interactive Fiction · Game Development · AI**
+
+<a href="https://github.com/Fadlelmula/DRACY-NOCTURNE">
+<img src="https://img.shields.io/badge/EXPLORE_DRACY-181818?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+A story-first dark fantasy visual novel exploring online friendship, meaningful choices, relationships, and the consequences of human decisions.
+
+- Branching dialogue and meaningful choices.
+- Multiple endings.
+- Relationship dimensions and persistent boundaries.
+- Save systems and story-state management.
+- Optional AI-powered conversations.
+
+**Built with:** Godot · TypeScript · Node.js
+
+*An evolving project. The story is still being written.*
+
+---
+
+<div align="center">
+
+### FADLELMULA.COM
+**Personal Digital Universe · Portfolio · Writing**
+
+<a href="https://fadlelmula.com">
+<img src="https://img.shields.io/badge/ENTER_THE_UNIVERSE-181818?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+
+</div>
+
+A personal digital universe bringing together projects, ideas, recommendations, collections, writing, and different areas of exploration.
+
+Designed around a distinctive dark visual identity and the concept of seven worlds.
+
+---
+
+<div align="center">
+
+### LEARNING ARCHIVE
+**Education · Experiments · Documentation**
+
+<a href="https://github.com/Fadlelmula/Learning-Archive">
+<img src="https://img.shields.io/badge/EXPLORE_ARCHIVE-181818?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</div>
+
+A growing archive of learning materials, experiments, notes, and practical exercises across programming, AI, data, psychology, and technology.
+
+---
+
+## 03 — GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fadlelmula&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC3545&icon_color=DC3545&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fadlelmula&layout=compact&hide_border=true&bg_color=0D1117&title_color=DC3545&text_color=E6EDF3" alt="Most used languages">
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Fadlelmula&hide_border=true&background=0D1117&ring=DC3545&fire=DC3545&currStreakLabel=DC3545&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak">
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Fadlelmula&bg_color=0D1117&color=E6EDF3&line=DC3545&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
+
+</div>
+
+---
+
+## 04 — Technologies & Tools
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,rust,sql" alt="Programming languages">
+
+### Frameworks & Development
+
+<img src="https://skillicons.dev/icons?i=react,tauri,nodejs,godot" alt="Frameworks and development tools">
+
+### Data & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode" alt="Data and developer tools">
+
+</div>
+
+My technical interests include:
+
+- Software engineering and application architecture.
+- Artificial intelligence and generative AI.
+- Data analysis and database systems.
+- Human-computer interaction and UX.
+- Privacy-focused and local-first applications.
+- Psychology and human behavior.
+
+---
+
+## 05 — Continuous Learning
+
+<div align="center">
+
+# 90+
+
+### MOOCs & Online Courses Completed
+
+*Apparently, collecting certificates is my version of collecting Pokémon.*
+
+</div>
+
+My learning journey includes:
+
+| Area | Topics |
+|---|---|
+| Programming | Python, JavaScript, SQL |
+| Artificial Intelligence | Generative AI, prompt engineering, AI ethics |
+| Data | Statistics, databases, data analysis |
+| Design | UX, UI, user experience |
+| Business | Agile project management, digital skills |
+| Psychology | Human behavior and related subjects |
+| Languages | French, Spanish and more |
+
+---
+
+## 06 — Currently Exploring
+
+- Artificial intelligence and intelligent systems.
+- Psychology, cognition, and human behavior.
+- Software architecture and product development.
+- Data-driven decision-making.
+- Human-computer interaction.
+- Building useful products from unconventional ideas.
+
+**Current status:** Learning something new, questioning something old, and probably opening another browser tab.
+
+---
+
+## 07 — Human.exe
+
+A few things you should probably know:
+
+- I enjoy psychology almost as much as I enjoy understanding systems.
+- I observe more than I reveal.
+- I like unconventional ideas and uncomfortable questions.
+- I appreciate dark aesthetics, storytelling, and music.
+- I believe intelligence is more interesting when combined with curiosity.
+- I have a habit of turning random thoughts into entire projects.
+
+**Known bugs:**
+- Overthinking: Enabled.
+- Curiosity: Cannot be disabled.
+- Browser tabs: Memory leak detected.
+- Sleep schedule: Feature not found.
+- Ideas at 3 AM: Unfortunately, working as intended.
+
+---
+
+## 08 — Find Me
+
+<div align="center">
+
+### Let's Connect
+
+<a href="https://fadlelmula.com">
+<img src="https://img.shields.io/badge/WEBSITE-fadlelmula.com-181818?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+
+<a href="https://www.linkedin.com/in/fadlelmulaali">
+<img src="https://img.shields.io/badge/LINKEDIN-Fadlelmula_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="https://github.com/Fadlelmula">
+<img src="https://img.shields.io/badge/GITHUB-Fadlelmula-181818?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<br><br>
+
+### Email
+
+<a href="mailto:work@fadlelmula.com">
+<img src="https://img.shields.io/badge/PROFESSIONAL-work%40fadlelmula.com-DC3545?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<br>
+
+<a href="mailto:personal@fadlelmula.com">
+<img src="https://img.shields.io/badge/PERSONAL-personal%40fadlelmula.com-181818?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<br><br>
+
+*Understanding isn't the end of the journey. It's where the interesting questions begin.*
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:58151C,100:DC3545&height=120&section=footer" width="100%" alt="Crimson footer">
 
 </div>
