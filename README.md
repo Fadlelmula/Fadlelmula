@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="./assets/BannerNew.png" width="100%" alt="Fadlelmula — Personal banner">
-
+<p align="center">
+  <img src="assets/github_readme_banner.png" width="100%" alt="Fadlelmula Ali">
+</p>
 <br>
 
 <a href="https://fadlelmula.com">
